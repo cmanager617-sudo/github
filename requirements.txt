@@ -1,0 +1,10 @@
+﻿Django==5.2.1
+gunicorn
+psycopg2-binary
+whitenoise
+dj-database-url
+python-dotenv
+razorpay
+twilio
+requests
+
